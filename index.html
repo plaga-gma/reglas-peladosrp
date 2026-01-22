@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reglamento - PeladosRP</title>
+    <a href="https://discord.gg/ZQBjwy3k42" target="_blank"
+      ><svg
+        class="icono-esquina"
+        viewBox="0 -28.5 256 256"
+        version="1.1"
+        xmlns="http://www.w3.org/2000/svg"
+        xmlns:xlink="http://www.w3.org/1999/xlink"
+        preserveAspectRatio="xMidYMid"
+        fill="#000000"
+      >
+        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+        <g
+          id="SVGRepo_tracerCarrier"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></g>
+        <g id="SVGRepo_iconCarrier">
+          <g>
+            <path
+              d="M216.856339,16.5966031 C200.285002,8.84328665 182.566144,3.2084988 164.041564,0 C161.766523,4.11318106 159.108624,9.64549908 157.276099,14.0464379 C137.583995,11.0849896 118.072967,11.0849896 98.7430163,14.0464379 C96.9108417,9.64549908 94.1925838,4.11318106 91.8971895,0 C73.3526068,3.2084988 55.6133949,8.86399117 39.0420583,16.6376612 C5.61752293,67.146514 -3.4433191,116.400813 1.08711069,164.955721 C23.2560196,181.510915 44.7403634,191.567697 65.8621325,198.148576 C71.0772151,190.971126 75.7283628,183.341335 79.7352139,175.300261 C72.104019,172.400575 64.7949724,168.822202 57.8887866,164.667963 C59.7209612,163.310589 61.5131304,161.891452 63.2445898,160.431257 C105.36741,180.133187 151.134928,180.133187 192.754523,160.431257 C194.506336,161.891452 196.298154,163.310589 198.110326,164.667963 C191.183787,168.842556 183.854737,172.420929 176.223542,175.320965 C180.230393,183.341335 184.861538,190.991831 190.096624,198.16893 C211.238746,191.588051 232.743023,181.531619 254.911949,164.955721 C260.227747,108.668201 245.831087,59.8662432 216.856339,16.5966031 Z M85.4738752,135.09489 C72.8290281,135.09489 62.4592217,123.290155 62.4592217,108.914901 C62.4592217,94.5396472 72.607595,82.7145587 85.4738752,82.7145587 C98.3405064,82.7145587 108.709962,94.5189427 108.488529,108.914901 C108.508531,123.290155 98.3405064,135.09489 85.4738752,135.09489 Z M170.525237,135.09489 C157.88039,135.09489 147.510584,123.290155 147.510584,108.914901 C147.510584,94.5396472 157.658606,82.7145587 170.525237,82.7145587 C183.391518,82.7145587 193.761324,94.5189427 193.539891,108.914901 C193.539891,123.290155 183.391518,135.09489 170.525237,135.09489 Z"
+              fill="#5865F2"
+              fill-rule="nonzero"
+            ></path>
+          </g>
+        </g></svg
+    ></a>
+    <style>
+      /* --- ESTILOS OPTIMIZADOS (Bordes -30% redondeados) --- */
+      :root {
+        --bg-color: #121212;
+        --card-bg: #1e1e1e;
+        --section-bg: #252525;
+        --accent-color: #3b82f6;
+        --text-main: #e0e0e0;
+        --text-secondary: #aaaaaa;
+        --border-color: #333333;
+
+        /* -- VARIABLES DE REDONDEO -- */
+        --radius-sm: 4px; /* Botones y detalles */
+        --radius-md: 7px; /* Tarjetas y buscador */
+        --radius-lg: 9px; /* Secciones grandes */
+      }
+
+      .icono-esquina {
+        /* Posición fija para que se quede ahí aunque hagas scroll */
+        position: fixed;
+
+        /* Ubicación */
+        top: 20px;
+        right: 40px;
+
+        /* Tamaño */
+        width: 40px;
+        height: 40px;
+
+        /* Asegura que esté por encima de otros elementos */
+        z-index: 1000;
+
+        /* Opcional: Cambia el cursor a mano si va a ser un botón */
+        cursor: pointer;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      .icono-esquina:hover path {
+        fill: #899de6;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-main);
+        line-height: 1.5;
+        padding-bottom: 40px;
+      }
+
+      /* Encabezado */
+      header {
+        background-color: #181818;
+        padding: 30px 15px;
+        text-align: center;
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      header h1 {
+        font-size: 2rem;
+        color: #fff;
+        margin-bottom: 5px;
+        text-transform: uppercase;
+      }
+      header span {
+        color: var(--accent-color);
+      }
+      header p {
+        color: var(--text-secondary);
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+      }
+
+      /* Buscador */
+      .search-container {
+        max-width: 600px;
+        margin: 0 auto;
+        position: relative; /* Necesario para ubicar el icono absoluto dentro */
+      }
+
+      /* Estilo del icono de lupa */
+      .search-icon {
+        position: absolute;
+        top: 50%;
+        left: 15px;
+        transform: translateY(-50%);
+        width: 18px;
+        height: 18px;
+        color: var(--text-secondary);
+        pointer-events: none; /* Permite hacer clic "a través" del icono */
+      }
+
+      #searchInput {
+        width: 100%;
+        padding: 12px 15px 12px 45px; /* Padding izquierdo aumentado para el icono */
+        border-radius: var(--radius-md);
+        border: 1px solid var(--border-color);
+        background-color: #0a0a0a;
+        color: #fff;
+        font-size: 1rem;
+      }
+
+      #searchInput:focus {
+        border-color: var(--accent-color);
+        outline: none;
+      }
+
+      #searchInput:focus + .search-icon {
+        color: var(--accent-color); /* Opcional: ilumina el icono al hacer foco */
+      }
+
+      /* Contenedor */
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 25px 15px;
+      }
+
+      /* Secciones (Categorías) */
+      .rule-section {
+        margin-bottom: 20px;
+        border: 1px solid var(--border-color);
+        background-color: var(--bg-color);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+      }
+
+      .section-header {
+        background-color: var(--section-bg);
+        padding: 15px 20px;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        user-select: none;
+      }
+
+      .section-header:hover {
+        background: rgb(45, 45, 45);
+      }
+
+      .section-header:active {
+        background-color: #333;
+      }
+
+      .section-title {
+        font-size: 1.1rem;
+        color: var(--accent-color);
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+
+      .section-arrow {
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+      }
+      .rule-section.active .section-arrow {
+        transform: rotate(180deg);
+      }
+
+      /* Contenido Sección (Oculto por defecto) */
+      .section-content {
+        display: none;
+        padding: 20px;
+        border-top: 1px solid var(--border-color);
+      }
+      .rule-section.active .section-content {
+        display: block;
+      }
+
+      /* Tarjetas de Reglas */
+      .rule-card {
+        background-color: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-md);
+        padding: 18px;
+        margin-bottom: 15px;
+      }
+      .rule-card:last-child {
+        margin-bottom: 0;
+      }
+
+      .rule-title {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: #fff;
+        margin-bottom: 8px;
+      }
+      .rule-desc {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+        margin-bottom: 12px;
+      }
+
+      /* Listas */
+      .rule-list {
+        list-style: none;
+        margin-bottom: 12px;
+        padding-left: 5px;
+      }
+      .rule-list li {
+        position: relative;
+        padding-left: 18px;
+        margin-bottom: 6px;
+        font-size: 0.9rem;
+        color: #ccc;
+      }
+      .rule-list li::before {
+        content: "•";
+        color: var(--accent-color);
+        position: absolute;
+        left: 0;
+        font-weight: bold;
+        font-size: 1.2em;
+        line-height: 1;
+        top: -1px;
+      }
+
+      /* Botón Detalles */
+      .btn-details {
+        background: none;
+        border: 1px solid #444;
+        color: var(--accent-color);
+        padding: 8px 14px;
+        border-radius: var(--radius-sm);
+        font-size: 0.85rem;
+        font-weight: 600;
+        cursor: pointer;
+        width: 100%;
+        text-align: center;
+        margin-top: 5px;
+      }
+      .btn-details:hover {
+        background-color: rgba(59, 130, 246, 0.1);
+        border-color: var(--accent-color);
+      }
+
+      /* Detalles Extra */
+      .extra-details {
+        display: none;
+        margin-top: 12px;
+        padding: 12px;
+        background-color: #151515;
+        border: 1px dashed #444;
+        border-radius: var(--radius-sm);
+        font-size: 0.9rem;
+        color: #bbb;
+      }
+      .extra-details.visible {
+        display: block;
+      }
+
+      .no-results {
+        text-align: center;
+        color: var(--text-secondary);
+        padding: 30px;
+        display: none;
+      }
+      footer {
+        text-align: center;
+        padding: 20px;
+        color: #555;
+        font-size: 0.75rem;
+        border-top: 1px solid var(--border-color);
+        margin-top: 30px;
+      }
+
+      @media (min-width: 600px) {
+        .btn-details {
+          width: auto;
+          display: inline-block;
+        }
+        header h1 {
+          font-size: 2.5rem;
+        }
+        .container {
+          padding: 40px 25px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Pelados<span>RP</span></h1>
+      <p>Reglamento Oficial</p>
+      <div class="search-container">
+        <svg
+          class="search-icon"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+          />
+        </svg>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Buscar regla (ej: RDM, Construcción...)"
+        />
+      </div>
+    </header>
+
+    <div class="container" id="contenedorReglas"></div>
+
+    <div id="noResults" class="no-results">
+      No se encontraron resultados para tu búsqueda.
+    </div>
+
+    <footer>
+      <p>&copy; 2026 PeladosRP - Por Plaga y Tegno.</p>
+    </footer>
+
+    <script>
+      /* ==========================================================================
+           ZONA DE EDICIÓN FÁCIL
+           ========================================================================== */
+
+    /* ==========================================================================
+           ZONA DE EDICIÓN FÁCIL (Reglamento Completo)
+           ========================================================================== */
+
+      const DATOS_REGLAMENTO = [
+        {
+          categoria: "Reglas Generales",
+          reglas: [
+            {
+              titulo: "Prohibido exploits, cheats y bugs",
+              descripcion: "Está estrictamente prohibido el uso de cualquier programa externo, exploit o glitch que otorgue ventaja.",
+              detalles: "El abuso de errores del juego para beneficio propio resultará en sanción inmediata."
+            },
+            {
+              titulo: "VPN, Proxies y Multicuentas",
+              descripcion: "Prohibido ocultar tu IP o evadir baneos usando otras cuentas.",
+              detalles: "Si tienes un baneo activo en una cuenta, se aplicará a cualquier otra cuenta con la que ingreses."
+            },
+            {
+              titulo: "SPAM y FLOOD",
+              descripcion: "Prohibido enlaces, publicidad, micspam o repetición masiva de mensajes/adverts."
+            },
+            {
+              titulo: "Reglas de Reportes y Sit",
+              descripcion: "Se exige honestidad y paciencia. Prohibido reportar por situaciones provocadas a propósito.",
+              detalles: "Mentir en un reporte conlleva sanción. Debes ser respetuoso; de lo contrario, el reporte puede ser cancelado o puedes ser silenciado."
+            },
+            {
+              titulo: "FailRP",
+              descripcion: "Obligación de actuar coherentemente con tu personaje y trabajo.",
+              detalles: "Ejemplos: Un perro no conduce, un policía no vandaliza, un taxista no se queda en casa. Actúa según tu rol lógico."
+            },
+            {
+              titulo: "Forzar Rol",
+              descripcion: "Prohibida la agresión verbal injustificada o interrumpir roles ajenos sin sentido.",
+              detalles: "Si los involucrados se sienten molestos por una interrupción sin lógica de rol, serás sancionado."
+            },
+            {
+              titulo: "RDM (Random Deathmatch)",
+              descripcion: "Prohibido matar o dañar sin un motivo de rol válido y previo.",
+              detalles: "Miradas feas, insultos leves o choques no son motivo de muerte. Debe haber una razón lógica y defendible."
+            },
+            {
+              titulo: "Metagaming (MG)",
+              descripcion: "Prohibido usar información externa al rol (OOC) para acciones dentro del juego (IC).",
+              detalles: "Tu personaje solo sabe lo que vivió desde su último spawn. Tras morir (NLR), esa información se pierde."
+            },
+            {
+              titulo: "NLR (New Life Rule)",
+              descripcion: "Al morir olvidas tu vida pasada. No puedes volver a la zona de muerte por 3 minutos.",
+              detalles: "No puedes cobrar venganza ni recordar quién te mató. Si un médico te revive, puedes estar en la zona pero olvidas el rol de tu 'muerte'."
+            },
+            {
+              titulo: "RDA (Random Arrest)",
+              descripcion: "El uso de esposas debe estar respaldado por una razón lógica y válida.",
+            },
+            {
+              titulo: "FearRP (Valorar Vida)",
+              descripcion: "Debes valorar tu vida. Si estás en inferioridad o riesgo mortal, debes mostrar miedo y obedecer.",
+              lista: [
+                "Nivel 1: Armas Melee (Cuchillos, palos)",
+                "Nivel 2: Pistolas",
+                "Nivel 3: Subfusiles / Fusiles / Escopetas",
+                "Nivel 4: Ametralladoras / Francotiradores"
+              ],
+              detalles: "Solo puedes defenderte si tu arma es de rango MAYOR a la del atacante. REGLA DE ORO: Si te superan en número (+2 personas), siempre ganan ellos, sin importar tu arma."
+            },
+            {
+              titulo: "Door-Abuse",
+              descripcion: "Prohibido abrir/cerrar puertas repetidamente para molestar o impedir el paso (spam de puertas)."
+            },
+            {
+              titulo: "Reglas de Mug/Robo",
+              descripcion: "Máximo permitido para robar: $500.",
+              lista: [
+                "Cooldown: 20 Minutos para robar a la MISMA persona.",
+                "Cooldown: 10 Minutos para robar a una persona DISTINTA."
+              ]
+            },
+            {
+              titulo: "BunnyHop",
+              descripcion: "Prohibido saltar repetidamente para ganar velocidad en situaciones de rol (tiroteos, persecuciones, raids)."
+            },
+            {
+              titulo: "RMT (Real Money Trading)",
+              descripcion: "Prohibida la venta de ítems, dinero o vehículos del juego por dinero real."
+            }
+          ]
+        },
+        {
+          categoria: "Reglas de Construcción",
+          reglas: [
+            {
+              titulo: "Prohibido el PropBlock",
+              descripcion: "Prohibido bloquear accesos sin keypad/fading door. No bloquear túneles ni zonas comunes.",
+              detalles: "Solo puedes tapar una habitación totalmente si NO la vas a usar para nada (ni guardar cosas ni esconderte)."
+            },
+            {
+              titulo: "Accesos Mínimos",
+              descripcion: "Toda base debe tener al menos UNA entrada accesible.",
+              detalles: "Si usas un garaje para guardar vehículos, este debe ser accesible obligatoriamente."
+            },
+            {
+              titulo: "Fading Door y Keypads",
+              descripcion: "Reglas estrictas para puertas invisibles.",
+              lista: [
+                "Keypads visibles de entrada y salida (No ocultos).",
+                "Máximo 2 fading doors por base.",
+                "El prop de la fading debe estar a 90°.",
+                "Tiempo de apertura mínimo: 4 segundos.",
+                "Prohibido abrir con teclado/botón (solo keypad).",
+                "Prohibidas las ventanas de tiro con fading door."
+              ]
+            },
+            {
+              titulo: "Balanceo de Protección",
+              descripcion: "Igualdad de condiciones en tiroteos (Base vs Raid).",
+              lista: [
+                "1 Defensor: Puede tener +2 zonas de ventaja.",
+                "2 Defensores: Cobertura igualada (2 para defender, 2 para atacar).",
+                "3+ Defensores: Cobertura igualada o a favor del atacante.",
+                "El defensor nunca puede estar 100% a cubierto sin riesgo."
+              ]
+            },
+            {
+              titulo: "Killbox y Laberintos",
+              descripcion: "Prohibidos pasillos de la muerte o caminos complejos.",
+              detalles: "El camino debe permitir el paso de 2 personas a la vez (ancho y largo). No se permiten laberintos."
+            },
+            {
+              titulo: "Bunkering",
+              descripcion: "Tus coberturas solo pueden cubrirte el 50% (agachado) o 100% (total), sin puntos medios pixel-perfect."
+            },
+            {
+              titulo: "Túneles y Obstáculos",
+              descripcion: "Prohibido obligar a agacharse o saltar para entrar a la base.",
+            },
+            {
+              titulo: "One-Way Props",
+              descripcion: "Prohibidos materiales que permiten ver/disparar desde un lado pero son invisibles/blindados desde el otro."
+            },
+            {
+              titulo: "Permisos",
+              descripcion: "Solo puedes construir si eres dueño, constructor contratado o tu trabajo lo permite."
+            }
+          ]
+        },
+        {
+          categoria: "Convivencia en Propiedades",
+          reglas: [
+            {
+              titulo: "Propiedad de Puertas",
+              descripcion: "Todos los miembros de la base deben ser dueños de las puertas (F2)."
+            },
+            {
+              titulo: "Límite de Personas",
+              descripcion: "Máximo 5 personas por vivienda (Mafia permite hasta 7)."
+            },
+            {
+              titulo: "Restricción de Trabajos",
+              descripcion: "Trabajos de distintas categorías no pueden convivir (salvo seguridad, mascotas, etc).",
+              detalles: "Criminales no conviven con policías, etc."
+            },
+            {
+              titulo: "Tiendas Miranda",
+              descripcion: "Uso exclusivo para Vendedores de Armas."
+            }
+          ]
+        },
+        {
+          categoria: "Manipulación de Props",
+          reglas: [
+            {
+              titulo: "Prohibido Prop Kill",
+              descripcion: "No matar, dañar o empujar jugadores usando props."
+            },
+            {
+              titulo: "Prohibido Prop Climb",
+              descripcion: "No usar props para trepar a zonas inalcanzables.",
+              detalles: "Dentro de tu casa puedes hacer escaleras si respetan las normas de construcción."
+            },
+            {
+              titulo: "Spawn de Props",
+              descripcion: "No spawnear props gigantes o excesivos innecesariamente. Prohibido spawnear en la calle."
+            }
+          ]
+        }
+      ];
+
+      /* ==========================================================================
+           LÓGICA
+           ========================================================================== */
+
+      const contenedor = document.getElementById("contenedorReglas");
+
+      DATOS_REGLAMENTO.forEach((seccion) => {
+        let reglasHTML = seccion.reglas
+          .map((regla) => {
+            let listaHTML =
+              regla.lista && regla.lista.length > 0
+                ? `<ul class="rule-list">${regla.lista.map((i) => `<li>${i}</li>`).join("")}</ul>`
+                : "";
+
+            let botonHTML = regla.detalles
+              ? `<button class="btn-details" onclick="toggleDetails(this)">Más detalles</button>
+                       <div class="extra-details"><p>${regla.detalles}</p></div>`
+              : "";
+
+            return `
+                <div class="rule-card">
+                    <div class="rule-title">${regla.titulo}</div>
+                    <div class="rule-desc">${regla.descripcion}</div>
+                    ${listaHTML}
+                    ${botonHTML}
+                </div>`;
+          })
+          .join("");
+
+        contenedor.innerHTML += `
+            <div class="rule-section">
+                <div class="section-header" onclick="toggleSection(this)">
+                    <span class="section-title">${seccion.categoria}</span>
+                    <span class="section-arrow">▼</span>
+                </div>
+                <div class="section-content">
+                    ${reglasHTML}
+                </div>
+            </div>`;
+      });
+
+      function toggleSection(headerElement) {
+        headerElement.parentElement.classList.toggle("active");
+      }
+
+      function toggleDetails(btnElement) {
+        const detailsDiv = btnElement.nextElementSibling;
+        detailsDiv.classList.toggle("visible");
+        btnElement.textContent = detailsDiv.classList.contains("visible")
+          ? "Ocultar"
+          : "Más detalles";
+      }
+
+      const searchInput = document.getElementById("searchInput");
+      const noResultsMsg = document.getElementById("noResults");
+
+      searchInput.addEventListener("input", function () {
+        const term = this.value.toLowerCase().trim();
+        const cards = document.getElementsByClassName("rule-card");
+        let hasResults = false;
+
+        for (let card of cards) {
+          const text = card.textContent.toLowerCase();
+          const section = card.closest(".rule-section");
+
+          if (text.includes(term)) {
+            card.style.display = "block";
+            // Si se busca algo, forzamos que se abra la sección
+            if (term !== "") section.classList.add("active");
+            hasResults = true;
+          } else {
+            card.style.display = "none";
+          }
+        }
+
+        if (term === "") {
+          for (let card of cards) card.style.display = "block";
+          hasResults = true;
+        }
+
+        noResultsMsg.style.display = hasResults ? "none" : "block";
+      });
+    </script>
+  </body>
+</html>
