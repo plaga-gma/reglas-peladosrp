@@ -77,8 +77,9 @@
       }
 
       body {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-          Helvetica, Arial, sans-serif;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
         background-color: var(--bg-color);
         color: var(--text-main);
         line-height: 1.5;
@@ -143,7 +144,9 @@
       }
 
       #searchInput:focus + .search-icon {
-        color: var(--accent-color); /* Opcional: ilumina el icono al hacer foco */
+        color: var(
+          --accent-color
+        ); /* Opcional: ilumina el icono al hacer foco */
       }
 
       /* Contenedor */
@@ -358,193 +361,398 @@
            ZONA DE EDICIÓN FÁCIL
            ========================================================================== */
 
-    /* ==========================================================================
-           ZONA DE EDICIÓN FÁCIL (Reglamento Completo)
-           ========================================================================== */
-
       const DATOS_REGLAMENTO = [
         {
-          categoria: "Reglas Generales",
+          categoria: "TERMINOLOGIA Y FUNCIONES",
           reglas: [
             {
-              titulo: "Prohibido exploits, cheats y bugs",
-              descripcion: "Está estrictamente prohibido el uso de cualquier programa externo, exploit o glitch que otorgue ventaja.",
-              detalles: "El abuso de errores del juego para beneficio propio resultará en sanción inmediata."
+              titulo: "IC y OOC",
+              descripcion:
+                "IC es todo lo que esta comprendido como rol (in character) y OOC es todo lo que no esta relacionado con el rol o tu personaje (out of character)",
+              detalles: "No hay mas detalles.",
             },
-            {
-              titulo: "VPN, Proxies y Multicuentas",
-              descripcion: "Prohibido ocultar tu IP o evadir baneos usando otras cuentas.",
-              detalles: "Si tienes un baneo activo en una cuenta, se aplicará a cualquier otra cuenta con la que ingreses."
-            },
-            {
-              titulo: "SPAM y FLOOD",
-              descripcion: "Prohibido enlaces, publicidad, micspam o repetición masiva de mensajes/adverts."
-            },
-            {
-              titulo: "Reglas de Reportes y Sit",
-              descripcion: "Se exige honestidad y paciencia. Prohibido reportar por situaciones provocadas a propósito.",
-              detalles: "Mentir en un reporte conlleva sanción. Debes ser respetuoso; de lo contrario, el reporte puede ser cancelado o puedes ser silenciado."
-            },
-            {
-              titulo: "FailRP",
-              descripcion: "Obligación de actuar coherentemente con tu personaje y trabajo.",
-              detalles: "Ejemplos: Un perro no conduce, un policía no vandaliza, un taxista no se queda en casa. Actúa según tu rol lógico."
-            },
-            {
-              titulo: "Forzar Rol",
-              descripcion: "Prohibida la agresión verbal injustificada o interrumpir roles ajenos sin sentido.",
-              detalles: "Si los involucrados se sienten molestos por una interrupción sin lógica de rol, serás sancionado."
-            },
-            {
-              titulo: "RDM (Random Deathmatch)",
-              descripcion: "Prohibido matar o dañar sin un motivo de rol válido y previo.",
-              detalles: "Miradas feas, insultos leves o choques no son motivo de muerte. Debe haber una razón lógica y defendible."
-            },
-            {
-              titulo: "Metagaming (MG)",
-              descripcion: "Prohibido usar información externa al rol (OOC) para acciones dentro del juego (IC).",
-              detalles: "Tu personaje solo sabe lo que vivió desde su último spawn. Tras morir (NLR), esa información se pierde."
-            },
-            {
-              titulo: "NLR (New Life Rule)",
-              descripcion: "Al morir olvidas tu vida pasada. No puedes volver a la zona de muerte por 3 minutos.",
-              detalles: "No puedes cobrar venganza ni recordar quién te mató. Si un médico te revive, puedes estar en la zona pero olvidas el rol de tu 'muerte'."
-            },
-            {
-              titulo: "RDA (Random Arrest)",
-              descripcion: "El uso de esposas debe estar respaldado por una razón lógica y válida.",
-            },
-            {
-              titulo: "FearRP (Valorar Vida)",
-              descripcion: "Debes valorar tu vida. Si estás en inferioridad o riesgo mortal, debes mostrar miedo y obedecer.",
-              lista: [
-                "Nivel 1: Armas Melee (Cuchillos, palos)",
-                "Nivel 2: Pistolas",
-                "Nivel 3: Subfusiles / Fusiles / Escopetas",
-                "Nivel 4: Ametralladoras / Francotiradores"
-              ],
-              detalles: "Solo puedes defenderte si tu arma es de rango MAYOR a la del atacante. REGLA DE ORO: Si te superan en número (+2 personas), siempre ganan ellos, sin importar tu arma."
-            },
-            {
-              titulo: "Door-Abuse",
-              descripcion: "Prohibido abrir/cerrar puertas repetidamente para molestar o impedir el paso (spam de puertas)."
-            },
-            {
-              titulo: "Reglas de Mug/Robo",
-              descripcion: "Máximo permitido para robar: $500.",
-              lista: [
-                "Cooldown: 20 Minutos para robar a la MISMA persona.",
-                "Cooldown: 10 Minutos para robar a una persona DISTINTA."
-              ]
-            },
-            {
-              titulo: "BunnyHop",
-              descripcion: "Prohibido saltar repetidamente para ganar velocidad en situaciones de rol (tiroteos, persecuciones, raids)."
-            },
-            {
-              titulo: "RMT (Real Money Trading)",
-              descripcion: "Prohibida la venta de ítems, dinero o vehículos del juego por dinero real."
-            }
-          ]
+          ],
         },
         {
-          categoria: "Reglas de Construcción",
+          categoria: "REGLAS GENERALES",
           reglas: [
             {
-              titulo: "Prohibido el PropBlock",
-              descripcion: "Prohibido bloquear accesos sin keypad/fading door. No bloquear túneles ni zonas comunes.",
-              detalles: "Solo puedes tapar una habitación totalmente si NO la vas a usar para nada (ni guardar cosas ni esconderte)."
+              titulo: "Prohibido el uso de exploits/cheats/bugs/glitches",
+              descripcion:
+                "Está estrictamente prohibido el uso de cualquier tipo de exploit, cheat, programa externo, bug o glitch que otorgue una ventaja dentro del juego. ",
+              detalles: "No hay mas detalles.",
             },
             {
-              titulo: "Accesos Mínimos",
-              descripcion: "Toda base debe tener al menos UNA entrada accesible.",
-              detalles: "Si usas un garaje para guardar vehículos, este debe ser accesible obligatoriamente."
+              titulo: "Zonas seguras",
+              descripcion:
+                "El hospital, casino, comisaria, spawn, ministerio de trabajo y banco son Zonas Protegidas, por ende, alli no se pueden realizar mugs o secuestros. Solo tomas de rehenes con el fin de llevar a cabo un raid.",
+              detalles: " ",
             },
             {
-              titulo: "Fading Door y Keypads",
-              descripcion: "Reglas estrictas para puertas invisibles.",
-              lista: [
-                "Keypads visibles de entrada y salida (No ocultos).",
-                "Máximo 2 fading doors por base.",
-                "El prop de la fading debe estar a 90°.",
-                "Tiempo de apertura mínimo: 4 segundos.",
-                "Prohibido abrir con teclado/botón (solo keypad).",
-                "Prohibidas las ventanas de tiro con fading door."
-              ]
+              titulo: "Prohibido el uso de VPN, proxies o multicuentas",
+              descripcion:
+                "Esta prohibido el uso de VPN, proxies, cuentas de terceros o cualquier metodo de ocultamiento de IP para ingresar al servidor. Si tenes un baneo activo en una cuenta, este se te sera aplicado en cualquier cuenta mediante la cual ingreses.",
+              detalles: " ",
             },
             {
-              titulo: "Balanceo de Protección",
-              descripcion: "Igualdad de condiciones en tiroteos (Base vs Raid).",
-              lista: [
-                "1 Defensor: Puede tener +2 zonas de ventaja.",
-                "2 Defensores: Cobertura igualada (2 para defender, 2 para atacar).",
-                "3+ Defensores: Cobertura igualada o a favor del atacante.",
-                "El defensor nunca puede estar 100% a cubierto sin riesgo."
-              ]
+              titulo: "Prohibido el SPAM y FLOOD de todo tipo",
+              descripcion:
+                "Esta terminantemente prohibido todo tipo de spam; enlaces, servicios, micspam o repeticion masiva de mensajes/adverts.",
+              detalles: " ",
             },
             {
-              titulo: "Killbox y Laberintos",
-              descripcion: "Prohibidos pasillos de la muerte o caminos complejos.",
-              detalles: "El camino debe permitir el paso de 2 personas a la vez (ancho y largo). No se permiten laberintos."
+              titulo: "FearRP",
+              descripcion:
+                " Es tu obligacion valorar tu vida; si la misma corre peligro, debes demostrar miedo, y debes hacer lo que sea necesario para preservarla. Por lo tanto, debes obedecer o mostrarte sumiso en situaciones de inferioridad y riesgo mortal, como lo son secuestros o robos a mano armada..<br><br>Prioridad de armamento en cuanto al FearRP; Si te apuntan con un arma, podes responder si solo si, tu arma de es de 'rango' mayor a la de quien te apunta; los rangos se definen en orden de:<br>- Armas de mano/melee (Cuchillos, espadas, palos, etc)<br>- Pistolas<br>- Subfusiles / Fusiles / Escopetas<br>- Subfusiles / Fusiles / Escopetas<br>De modo que, si te apuntan con una pistola y tenes un subfusil, podes responder, si te apuntan con un fusil y tenes un francotirador podes responder, si te apuntan con una escopeta y tenes una pistola NO podes responder, etc.<br> IMPORTANTE: Si quienes te apuntan con un arma te superan en cantidad por mas de 2 personas, inmediatamente tienen superioridad ellos, independientemente del rango de arma que tengas; Si estas solo y te apuntan entre 3 debes obedecer. Si estas con un grupo de amigos, son 3 y te apuntan entre 6, debes obedecer. (Digase obedecer a colaborar en roles logicos que sus personajes les permitan emplear)<br>El FearRP no aplica en medio de un Raid o allanamiento. Ya sea como atacante o defensor.",
+              detalles: " ",
             },
             {
-              titulo: "Bunkering",
-              descripcion: "Tus coberturas solo pueden cubrirte el 50% (agachado) o 100% (total), sin puntos medios pixel-perfect."
+              titulo: "Balanceo de proteccion",
+              descripcion:
+                "Se debe igualar la cantidad de zonas de cobertura del lado del atacante y el defensor en los siguientes casos:<br> - Si hay solamente 1 defensor, este puede tener hasta 2 zonas de cobertura de diferencia con el atacante.<br>- Si hay 2 defensores y hay cobertura para ambos, en la zona de ataque tiene que haber cobertura comoda para 2 personas.<br>- Si hay 3 defensores, debe haber cobertura para 3 atacantes.<br>- Si hay +3 defensores, estos pueden poner cobertura para todos los adicionales, sin necesidad de igualar condiciones para los atacantes.<br>La zona del atacante puede no tener cobertura en el caso de que el defensor tampoco la tenga, con la condicion de que el defensor no puede ponerse a cubierto en NINGUN momento durante un raid.",
+              detalles: " ",
             },
             {
-              titulo: "Túneles y Obstáculos",
-              descripcion: "Prohibido obligar a agacharse o saltar para entrar a la base.",
+              titulo: "Prohibidos los pasillos de la muerte o killbox",
+              descripcion:
+                "Todo camino debe tener como minimo libertad de movimiento para 2 personas a lo ancho y a lo largo; no deben verse obligados a 'tosquearse' o trabarse entre si, para moverse dentro del mismo.<br><br>Los accesos a los keypads no pueden tener caminos largos sin cobertura. En caso de haber cobertura esta debe poder ser rapidamente accedida.<br><br>No esta permitido hacer laberintos dentro de una base, o caminos complejos",
+              detalles: " ",
             },
             {
-              titulo: "One-Way Props",
-              descripcion: "Prohibidos materiales que permiten ver/disparar desde un lado pero son invisibles/blindados desde el otro."
+              titulo: "Prohibido el Bunkering",
+              descripcion:
+                "Tus coberturas solo pueden cubrirte el 50% o el 100% del cuerpo, sin puntos medios.",
+              detalles: " ",
             },
             {
-              titulo: "Permisos",
-              descripcion: "Solo puedes construir si eres dueño, constructor contratado o tu trabajo lo permite."
-            }
-          ]
+              titulo: "Prohibidos los tuneles u obstaculos",
+              descripcion:
+                "No esta permitido usar tuneles, obstrucciones o entidades/props que dificulten el movimiento dentro de una base. No debe ser necesario agacharse o saltar para transitar ningun pasillo o sitio de tu base.",
+              detalles: " ",
+            },
+            {
+              titulo: "No esta permitido el One-Way Prop",
+              descripcion:
+                "Está prohibido utilizar props que permitan ver o disparar desde un lado, pero que sean invisibles o impenetrables desde el otro (conocido como 'one-way prop').",
+              detalles: " ",
+            },
+            {
+              titulo: "Permiso de construccion:",
+              descripcion:
+                "Solo podes construir dentro de una propiedad si sos el propietario, si sos un constructor contratado o si tu job te permite construir en el establecimiento que estes.",
+              detalles: " ",
+            },
+          ],
         },
         {
-          categoria: "Convivencia en Propiedades",
+          categoria: "REGLAS DE CONVIVENCIA EN PROPIEDADES",
           reglas: [
             {
-              titulo: "Propiedad de Puertas",
-              descripcion: "Todos los miembros de la base deben ser dueños de las puertas (F2)."
+              titulo: "Propiedad de las puertas",
+              descripcion:
+                "Todas las puertas deben ser compradas por todos los miembros de la casa/ todos los miembros deben estar agregados a la casa.",
+              detalles: " ",
             },
             {
-              titulo: "Límite de Personas",
-              descripcion: "Máximo 5 personas por vivienda (Mafia permite hasta 7)."
+              titulo: "Limite de personas por vivienda",
+              descripcion:
+                "En una casa o base no pueden vivir mas de 5 personas, a exepcion de la casa de la mafia donde pueden ser hasta 7.",
+              detalles: " ",
             },
             {
-              titulo: "Restricción de Trabajos",
-              descripcion: "Trabajos de distintas categorías no pueden convivir (salvo seguridad, mascotas, etc).",
-              detalles: "Criminales no conviven con policías, etc."
+              titulo: "Restriccion de convivencia por Trabajo",
+              descripcion:
+                "Trabajos de distintas categorias no podran compartir casas a menos de que la funcion de su job lo permita (Por ejemplo seguridad privada, asistentes o mascotas).",
+              detalles: " ",
             },
             {
-              titulo: "Tiendas Miranda",
-              descripcion: "Uso exclusivo para Vendedores de Armas."
-            }
-          ]
+              titulo: "Uso exclusivo de tiendas Miranda",
+              descripcion:
+                "Las tiendas Miranda solo podran ser utilizadas por vendedores de armas. Ningún otro trabajo podrá usarlas, aunque estas se encuentren desocupadas. Son espacios dedicados.",
+              detalles: " ",
+            },
+          ],
         },
         {
-          categoria: "Manipulación de Props",
+          categoria: "REGLAS DE MANIPULACION DE PROPS",
           reglas: [
             {
-              titulo: "Prohibido Prop Kill",
-              descripcion: "No matar, dañar o empujar jugadores usando props."
+              titulo: "Prohibido el Prop Kill",
+              descripcion:
+                "Está estrictamente prohibido matar o dañar a otros usuarios utilizando props. Esto incluye empujarlos, aplastarlos o dejarlos caer encima.",
+              detalles: " ",
             },
             {
-              titulo: "Prohibido Prop Climb",
-              descripcion: "No usar props para trepar a zonas inalcanzables.",
-              detalles: "Dentro de tu casa puedes hacer escaleras si respetan las normas de construcción."
+              titulo: "Prohibido el Prop-Climb",
+              descripcion:
+                "Está prohibido trepar edificaciones o acceder a lugares inalcanzables mediante el uso de props. Esto incluye cualquier método para alcanzar zonas no diseñadas para el acceso regular.<br>Dentro de una casa puede hacerse, si solo si, se hace una rampa o escalera que no rompa con las reglas de construccion.",
+              detalles: " ",
             },
             {
-              titulo: "Spawn de Props",
-              descripcion: "No spawnear props gigantes o excesivos innecesariamente. Prohibido spawnear en la calle."
-            }
-          ]
-        }
+              titulo: "Restricciones de Spawn de Props",
+              descripcion:
+                "No está permitido spawnear props muy grandes o en cantidad excesiva de manera innecesaria. De ser posible, usa el minimo de props necesarios para tu base. (Eso ultimo es opcional, pero se agradece si colaboran, se vera reflejado en el rendimiento del gameplay de todos)<br>Asimismo, está prohibido spawnear props en las calles o fuera de tu residencia a menos de que tu job lo permita.",
+              detalles: " ",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS DE GUBERNAMENTALES",
+          reglas: [
+            {
+              titulo: "Gobierno y policia",
+              descripcion:
+                "La fuerza de seguridad es el pilar de la estabilidad y el orden en la ciudad. Sus acciones deben priorizas la seguridad civil y el cumplimiento de la ley. Es crucial que la policia utilice sus herramientas, incluyendo las armas no letales, de manera justa y proporcional.",
+              detalles: " ",
+            },
+            {
+              titulo: "Prohibido el RDA (Random Arrest)",
+              descripcion:
+                "Todo trabajo policial o de seguridad que tenga esposas, debe utilizarlas responsablemente. Cada arresto o uso de las esposas debe estar respaldado por un rol y razones logicas validas.",
+              detalles: " ",
+            },
+            {
+              titulo: "Matar es el último recurso",
+              descripcion:
+                "La prioridad principal de la fuerza de seguridad es arrestar a los sospechosos. Matar a alguien es siempre el último recurso y solo se permite en situaciones donde la vida de un agente o civil esté en peligro inminente y no haya otra opción.",
+              detalles: " ",
+            },
+            {
+              titulo: "Impresoras de dinero (uso restringido)",
+              descripcion:
+                "Los miembros de la fuerza de seguridad pueden usar impresoras de dinero solo si las manejan únicamente con el banquero. Está prohibido entregar impresoras a cualquier otro usuario.",
+              detalles: " ",
+            },
+            {
+              titulo: "Órdenes de arresto (/wanted)",
+              descripcion:
+                "Se puede emitir una orden de arresto usando el comando /wanted [Usuario] [Razón]. La razón debe ser válida y basada en el rol.",
+              detalles: " ",
+            },
+            {
+              titulo: "Órdenes de allanamiento (/warrant)",
+              descripcion:
+                "Para entrar a una propiedad privada, es obligatorio obtener una orden de allanamiento utilizando el comando /warrant [Usuario] [Razón]. Sin esta orden, el allanamiento es ilegal en el rol.",
+              detalles: " ",
+            },
+            {
+              titulo: "Acción obligatoria ante ilícitos",
+              descripcion:
+                "La policía debe actuar obligatoriamente ante cualquier acción ilícita. No pueden ignorar estos delitos.<br>Condiciones de FearRP:<br>- Si estas solo, y los criminales te superan en cantidad por 2 personas y estas estan aramadas, debes ceder (necesitas llamar refuerzos para poder actuar).<br>- Si estas en grupo con otros 2 policias o mas, no aplica la regla anterior, y estas obligado a actuar.",
+              detalles: " ",
+            },
+            {
+              titulo: "Prohibido apropiarse de items/entidades confizcadas",
+              descripcion:
+                "Los agentes tienen prohibido poseer o usar cualquier tipo de evidencia ilegal, estas deben ser destruidas de inmediato.",
+              detalles: " ",
+            },
+            {
+              titulo: "Allanamiento por denuncias de civiles",
+              descripcion:
+                "Se puede allanar una propiedad si dos o mas civiles acusan de forma consistente y creible que hay actividad ilegal en la propiedad o por parte del usuario.",
+              detalles: " ",
+            },
+            {
+              titulo: "Construcción en comisaría",
+              descripcion:
+                "Solo el comisario tiene permiso para construir o modificar dentro de las instalaciones de la comisaría.",
+              detalles: " ",
+            },
+            {
+              titulo: "Construcción en la casa rosada",
+              descripcion:
+                "Solo el presidente tiene permiso para construir o modificar dentro del edificio presidencial.",
+              detalles: " ",
+            },
+            {
+              titulo: "Toque de queda: Tiempo para civiles",
+              descripcion:
+                "Durante un toque de queda, la policía debe dar un margen de al menos 2 minutos a los civiles para que regresen a sus casas antes de proceder a arrestar o reprimir.",
+              detalles: " ",
+            },
+          ],
+        },
+        {
+          categoria: "PRESIDENCIA",
+          reglas: [
+            {
+              titulo: "Uso de Impresora de Dinero y Armas",
+              descripcion:
+                "Tanto el presidente como su secretaria podrán hacer uso de la impresora de dinero, siempre que sea exclusivamente en su despacho. Además, ni el presidente ni su secretaria podrán poseer armas adicionales a las que se les proporcionan por defecto en su trabajo.",
+              detalles: " ",
+            },
+            {
+              titulo: "Rol de Presidente (Dictador o Normal)",
+              descripcion:
+                "Siendo presidente, podrás elegir si adoptar un rol de Dictador o de un Presidente normal. Ambas opciones deben desarrollarse dentro de los límites del roleplay y las normativas del servidor.",
+              detalles: " ",
+            },
+            {
+              titulo: "Restricción de Seguridad Privada",
+              descripcion:
+                "El presidente no podrá contratar seguridad privada. Su única protección designada es el SERVICIO SECRETO.",
+              detalles: " ",
+            },
+            {
+              titulo: "Condiciones para Toque de Queda",
+              descripcion:
+                "El toque de queda solo podrá ser aplicado durante raids grandes (Comisaría, Joyería, Banco) y durante una guerra o secuestro presidencial. El toque de queda deberá ser inmediatamente levantado apenas finalicen dichos eventos.",
+              detalles: " ",
+            },
+            {
+              titulo: "Vigencia y Anuncio de Leyes",
+              descripcion:
+                "Las leyes entrarán en vigencia en cuanto el presidente termine de redactarlas en la pantalla y lo anuncie por medio de una emisión (/broadcast), aclarando 'en 5 minutos leyes vigentes'.",
+              detalles: " ",
+            },
+            {
+              titulo: "Uso de Fondos de la Ciudad",
+              descripcion:
+                "El presidente no podrá usar los fondos de la ciudad para sí mismo. Todos los gastos deben estar justificados y ser para el beneficio de la ciudad o sus ciudadanos.",
+              detalles: " ",
+            },
+            {
+              titulo: "Refugio durante Toque de Queda",
+              descripcion:
+                "Toda persona sin casa (vagabundo, jugador de fútbol, ciudadanos, etc.) deben permanecer en la comisaria o el hospital durante el toque de queda.",
+              detalles: " ",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS DE PURGA",
+          reglas: [
+            {
+              titulo: "Prohibido purgar con arma de Job",
+              descripcion:
+                "No podes usar ningun arma que venga incluida con tu trabajo para purgar.",
+              detalles: " ",
+            },
+            {
+              titulo: "Zona Restringida para Trabajos Gubernamentales",
+              descripcion:
+                "Todos los trabajos gubernamentales deberán permanecer dentro de la zona RESTRINGIDA de la comisaría (a partir de la segunda puerta). Salir de esta zona es una infracción.",
+              detalles: " ",
+            },
+            {
+              titulo: "Policías: Prohibido Purgar, Permitido Defenderse",
+              descripcion:
+                "Los policías NO PUEDEN PURGAR. Sin embargo, sí podrán defenderse ante un ataque si un ciudadano o purgador intenta entrar en la zona restringida de la comisaría.<br>IMPORTANTE: SOLO pueden defenderse dentro de comisaria, no pueden defenderse fuera de la misma.",
+              detalles: " ",
+            },
+            {
+              titulo: "Restricción de Robos",
+              descripcion:
+                "El Armario Policial, Banco, Supermercados, Almacen Presidencial y Joyería no pueden ser robadas durante la purga.",
+              detalles: " ",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS DE PARTY",
+          reglas: [
+            {
+              titulo: "Coherencia a la hora de formar un grupo",
+              descripcion:
+                "Un policía, por ejemplo, no puede compartir una party con ladrones. Las parties deben mantener la coherencia con los roles de cada jugador para evitar situaciones de FailRP que rompan la inmersión del juego.",
+              detalles: " ",
+            },
+            {
+              titulo: "Toda party tendrá que respetar las reglas",
+              descripcion:
+                "Las parties no eximen del cumplimiento de las reglas generales de convivencia y las específicas de cada rol. Esto incluye normas de construcción, comportamiento y cualquier otra regla del servidor.",
+              detalles: " ",
+            },
+            {
+              titulo: "Defensa de propiedad",
+              descripcion:
+                "La party no puede defender tu casa o edificio (armería, distribuidor, casino, banco, etc...), solo los propietarios de la misma o contratados.",
+              detalles: " ",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS DE PARTY",
+          reglas: [
+            {
+              titulo: "Coherencia a la hora de formar un grupo",
+              descripcion:
+                "Un policía, por ejemplo, no puede compartir una party con ladrones. Las parties deben mantener la coherencia con los roles de cada jugador para evitar situaciones de FailRP que rompan la inmersión del juego.",
+              detalles: " ",
+            },
+            {
+              titulo: "Toda party tendrá que respetar las reglas",
+              descripcion:
+                "Las parties no eximen del cumplimiento de las reglas generales de convivencia y las específicas de cada rol. Esto incluye normas de construcción, comportamiento y cualquier otra regla del servidor.",
+              detalles: " ",
+            },
+            {
+              titulo: "Defensa de propiedad",
+              descripcion:
+                "La party no puede defender tu casa o edificio (armería, distribuidor, casino, banco, etc...), solo los propietarios de la misma o contratados.",
+              detalles: " ",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS DE RAIDEOS",
+          reglas: [
+            {
+              titulo: "Condiciones Generales para Robos/Raids",
+              descripcion:
+                "- No se pueden formar robos/raids de más de 5 Integrantes, esto incluye a los contratados, mascotas y medicos de apoyo.<br>- Al comenzar el raid, todos los participantes deberán tener el arma equipada.<br>- Los robos a Banco o Comisaría no pueden tener menos de 3 integrantes.<br>- Los robos al boliche, casino, hotel y restaurante no pueden tener menos de 2 integrantes.<br>- Si mueres durante un raid, ya sea como defensor o atacante, no puedes volver al mismo. Si vivis en la propiedad debes esperar a que el raid termine para volver, y si sos del grupo de los atacantes, debes esperar a tus compañeros en alguna zona alejada.",
+              detalles: " ",
+            },
+            {
+              titulo: "Cooldown / Tiempos de espera",
+              descripcion:
+                "- No podes volver a raidear la misma casa hasta dentro de 20 minutos.<br>- No podes iniciar un nuevo raid en una casa distinta hasta dentro de 10 minutos.",
+              detalles: " ",
+            },
+            {
+              titulo: "NO Counter-Raid",
+              descripcion:
+                "No se podrá intervenir en raids/robos ajenos curando, matando, incluyéndote o interviniendo en un robo ya empezado. Debes mantenerte al margen de robos en los que no seas participante directo.",
+              detalles: " ",
+            },
+            {
+              titulo: "Abandono de Raid de Joyería/Boveda",
+              descripcion:
+                "En caso de que se esté llevando a cabo un robo a Joyería o a la boveda del banco y la purga comenzara, se debe abandonar el raid inmediatamente. La purga tiene prioridad.",
+              detalles: " ",
+            },
+            {
+              titulo: "RDM en Raids a establecimientos publicos",
+              descripcion:
+                "Se considera RDM entrar a robar un establecimiento publico (casino, hospital, banco, restaurantes, supermercados) y matar a las personas que estén dentro las cuales no presenten una amenaza para el ladrón y valoren su vida. Ellos deberán respetar el FearRP y pueden ser tomados como rehenes en lugar de ser abatidos sin justificación.",
+              detalles: " ",
+            },
+          ],
+        },
+        {
+          categoria: "CARJACKING (Robo de Vehiculos)",
+          reglas: [
+            {
+              titulo: "Rescate",
+              descripcion:
+                "El límite de dinero de rescate por automóvil es de $2.500 por cada uno.",
+              detalles: " ",
+            },
+            {
+              titulo: "Prohibido robar autos de job",
+              descripcion:
+                "NO se podrán robar autos de trabajos específicos (como taxis, patrulleros, o el auto del presidente). Estos vehículos están protegidos.",
+              detalles: " ",
+            },
+            {
+              titulo: "Prohibido matar al conductor",
+              descripcion:
+                "No está permitido matar al conductor si se encuentra dentro del vehículo para robarlo.",
+              detalles: " ",
+            },
+          ],
+        },
       ];
 
       /* ==========================================================================
@@ -596,7 +804,7 @@
         const detailsDiv = btnElement.nextElementSibling;
         detailsDiv.classList.toggle("visible");
         btnElement.textContent = detailsDiv.classList.contains("visible")
-          ? "Ocultar"
+          ? "Ocultar Detalles"
           : "Más detalles";
       }
 
