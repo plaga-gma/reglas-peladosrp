@@ -363,49 +363,235 @@
 
       const DATOS_REGLAMENTO = [
         {
-          categoria: "TERMINOLOGIA Y FUNCIONES",
+          categoria: "TERMINOLOGÍA Y DEFINICIONES",
           reglas: [
             {
-              titulo: "IC y OOC",
+              titulo: "¿Qué es Roleplay (RP)?",
               descripcion:
-                "IC es todo lo que esta comprendido como rol (in character) y OOC es todo lo que no esta relacionado con el rol o tu personaje (out of character)",
-              detalles: "No hay mas detalles.",
-            },
-          ],
-        },
-        {
-          categoria: "REGLAS GENERALES",
-          reglas: [
-            {
-              titulo: "Prohibido el uso de exploits/cheats/bugs/glitches",
-              descripcion:
-                "Está estrictamente prohibido el uso de cualquier tipo de exploit, cheat, programa externo, bug o glitch que otorgue una ventaja dentro del juego. ",
-              detalles: "No hay mas detalles.",
+                "El Roleplay (juego de rol) consiste en interpretar un personaje dentro del juego, actuando como lo haría en la vida real. Debes sumergirte en tu rol y tomar decisiones coherentes con tu personaje.",
+              detalles: "",
             },
             {
-              titulo: "Zonas seguras",
+              titulo: "IC (In Character) y OOC (Out Of Character)",
               descripcion:
-                "El hospital, casino, comisaria, spawn, ministerio de trabajo y banco son Zonas Protegidas, por ende, alli no se pueden realizar mugs o secuestros. Solo tomas de rehenes con el fin de llevar a cabo un raid.",
-              detalles: " ",
+                "IC es todo lo que sucede, se dice o se sabe dentro del personaje (el mundo del roleplay). OOC es todo lo que está fuera del personaje: conversaciones sobre el juego, dudas técnicas o temas no relacionados con el rol.",
+              detalles: "",
             },
             {
-              titulo: "Prohibido el uso de VPN, proxies o multicuentas",
+              titulo: "Chat OOC (/ooc o //)",
               descripcion:
-                "Esta prohibido el uso de VPN, proxies, cuentas de terceros o cualquier metodo de ocultamiento de IP para ingresar al servidor. Si tenes un baneo activo en una cuenta, este se te sera aplicado en cualquier cuenta mediante la cual ingreses.",
-              detalles: " ",
+                "Esta prohibido rolear o hablar sobre cosas internas del Rol por ese chat. Todo mensaje IC debe ser enviado via /x, /anon, /advert o el chat local",
+              detalles: "",
             },
             {
-              titulo: "Prohibido el SPAM y FLOOD de todo tipo",
+              titulo: "FailRP (Fallo de Rol)",
               descripcion:
-                "Esta terminantemente prohibido todo tipo de spam; enlaces, servicios, micspam o repeticion masiva de mensajes/adverts.",
-              detalles: " ",
+                "Realizar acciones que rompen la inmersión del roleplay. Incluye actuar de forma incoherente con tu personaje y sus reglas, o la situación en la que esté",
+              detalles:
+                "Ejemplos: Policías cometiendo crímenes, médicos participando en tiroteos, vagabundos conduciendo vehículos de lujo sin justificación, actuar sin valorar tu vida cuando estás amenazado.",
+            },
+            {
+              titulo: "RDM (Random DeathMatch)",
+              descripcion:
+                "Matar o atacar a otro jugador sin una razón válida dentro del rol. Todo combate debe estar justificado por una situación de roleplay y dicha justificacion no puede contradecir ninguna regla.",
+              detalles:
+                "Razones válidas incluyen: defensa propia por un ataque previo, defensa de propiedad o mug (siguiendo las reglas del FearRP)",
+            },
+            {
+              titulo: "NLR (New Life Rule - Regla de Nueva Vida)",
+              descripcion:
+                "Al morir, tu personaje olvida los eventos que llevaron a su muerte. No puedes regresar al lugar donde moriste durante los proximos 3 minutos (En caso de ser un Raid o allanamiento, debes esperar a que este termine para volver)",
+              detalles:
+                "Tu personaje 'recuerda' su vida general, amistades y enemistades, pero no los últimos momentos antes de morir ni quién fue responsable de tu muerte.Por ende no puedes vengarte",
+            },
+            {
+              titulo: "Metagaming (MG)",
+              descripcion:
+                "Usar información obtenida fuera del juego (OOC) para beneficiarse dentro del rol (IC). Esto incluye información de Discord, streams o conversaciones externas al servidor.",
+              detalles:
+                "Por ejemplo ver una foto de discord y utilizar esa informacion para denunciar la base con la policia, o usar mensajes del chat OOC para beneficio IC",
             },
             {
               titulo: "FearRP",
               descripcion:
-                " Es tu obligacion valorar tu vida; si la misma corre peligro, debes demostrar miedo, y debes hacer lo que sea necesario para preservarla. Por lo tanto, debes obedecer o mostrarte sumiso en situaciones de inferioridad y riesgo mortal, como lo son secuestros o robos a mano armada..<br><br>Prioridad de armamento en cuanto al FearRP; Si te apuntan con un arma, podes responder si solo si, tu arma de es de 'rango' mayor a la de quien te apunta; los rangos se definen en orden de:<br>- Armas de mano/melee (Cuchillos, espadas, palos, etc)<br>- Pistolas<br>- Subfusiles / Fusiles / Escopetas<br>- Subfusiles / Fusiles / Escopetas<br>De modo que, si te apuntan con una pistola y tenes un subfusil, podes responder, si te apuntan con un fusil y tenes un francotirador podes responder, si te apuntan con una escopeta y tenes una pistola NO podes responder, etc.<br> IMPORTANTE: Si quienes te apuntan con un arma te superan en cantidad por mas de 2 personas, inmediatamente tienen superioridad ellos, independientemente del rango de arma que tengas; Si estas solo y te apuntan entre 3 debes obedecer. Si estas con un grupo de amigos, son 3 y te apuntan entre 6, debes obedecer. (Digase obedecer a colaborar en roles logicos que sus personajes les permitan emplear)<br>El FearRP no aplica en medio de un Raid o allanamiento. Ya sea como atacante o defensor.",
-              detalles: " ",
+                "Es tu obligacion valorar tu vida; si la misma corre peligro, debes demostrar miedo, y debes hacer lo que sea necesario para preservarla. Por lo tanto, debes obedecer o mostrarte sumiso en situaciones de inferioridad y riesgo mortal, como lo son secuestros o robos a mano armada..<br><br>Prioridad de armamento en cuanto al FearRP; Si te apuntan con un arma, podes responder si solo si, tu arma de es de 'rango' mayor a la de quien te apunta; los rangos se definen en orden de:<br>- Armas de mano/melee (Cuchillos, espadas, palos, etc)<br>- Pistolas<br>- Subfusiles / Fusiles / Escopetas<br>- Subfusiles / Fusiles / Escopetas <br>IMPORTANTE: Si quienes te apuntan con un arma te superan en cantidad por mas de 2 personas, inmediatamente tienen superioridad ellos, independientemente del rango de arma que tengas;<br> - Si estas solo y te apuntan entre 3 debes obedecer.<br> - Si estas con un grupo de amigos, son 3 y te apuntan entre 6, debes obedecer.<br>(Digase obedecer a colaborar en roles logicos que sus personajes les permitan emplear)<br><br>El FearRP no aplica en medio de un Raid o allanamiento. Ya sea como atacante o defensor.",
+              detalles:
+                "Ejemplos: si te apuntan con una pistola y tenes un subfusil, podes responder, si te apuntan con un fusil y tenes un francotirador podes responder, si te apuntan con una escopeta y tenes una pistola NO podes responder, etc.",
             },
+            {
+              titulo: "Prohibicion al PropClimb y al PropBlock",
+              descripcion:
+                "PropClimb: usar props como rampas o escaleras para alcanzar lugares que serian inaccesibles sin ellos (Esto solo puedes hacerlo dentro de tu casa y cumpliendo con todas las reglas de construccion).<br> PropBlock: bloquear con props entradas, accesos, caminos o espacios públicos.",
+              detalles:
+                "Ambas acciones están completamente prohibidas y resultarán en sanciones graves.",
+            },
+            {
+              titulo: "Raid y Carjacking",
+              descripcion:
+                "Raid: acción ofensiva organizada para asaltar una propiedad.<br>Carjacking: robo de vehículos a otros jugadores.",
+              detalles: "(Reglas para ambas acciones mas abajo)",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS GENERALES DE CONVIVENCIA",
+          reglas: [
+            {
+              titulo: "Respeto entre Jugadores",
+              descripcion:
+                "Mantén un trato respetuoso con todos los miembros de la comunidad. Se prohíbe estrictamente el racismo, discriminación, insultos personales, acoso o cualquier forma de toxicidad no consensuada y fuera de un ambiente de bromas",
+              detalles:
+                "El incumplimiento resultará en sanciones severas que pueden incluir ban permanente según la gravedad de la falta.",
+            },
+            {
+              titulo: "Prohibición de Hacks y Cheats",
+              descripcion:
+                "El uso de programas externos, hacks, exploits, bugs o cualquier ventaja injusta está terminantemente prohibido y resultará en un baneo permanente sin derecho a apelacion.<br>Si encontras un bug o exploit es tu obligacion reportarlo al staff.",
+              detalles:
+                "Esto incluye: aimbots, wallhacks, speedhacks, uso de glitches conocidos, exploits de duplicación, y cualquier modificación no autorizada del cliente.",
+            },
+            {
+              titulo: "Desconexion durante un reporte activo",
+              descripcion:
+                "Desconectarte en medio de un reporte no te exime de la culpabilidad por tu acusacion. Si te vas, el staff a cargo puede sancionarte igualmente si te cree culpable",
+              detalles:
+                "La evidencia requerida para declararte culpable pasa a ser menor tras tu desconexion.",
+            },
+            {
+              titulo: "Evasión de Sanciones",
+              descripcion:
+                "No está permitido evadir bans mediante cuentas alternativas. Las cuentas secundarias descubiertas serán baneadas permanentemente.",
+              detalles:
+                "Si tienes una sanción activa, debes cumplirla en su totalidad. Puedes apelar sanciones injustas a través del Discord oficial.",
+            },
+            {
+              titulo: "No Spam",
+              descripcion:
+                "Evita el spam por chat de texto, micrófono o comandos. Esto incluye mensajes repetitivos o publicidad no autorizada.",
+              detalles: "",
+            },
+            {
+              titulo: "Uso Apropiado de Micrófono",
+              descripcion:
+                "Se puede utilizar modulador de voz o reproducir musica via microfono si solo si esta consensuado por el resto de participantes del rol, y no molesta significativamente a nadie. Durante un reporte estan totalmente prohibidas ambas cosas.",
+              detalles: "",
+            },
+            {
+              titulo: "La palabra del Staff",
+              descripcion:
+                "Las decisiones del staff son finales. Si no estás de acuerdo con una sanción, puedes apelarla en el Discord oficial de forma respetuosa. Nunca discutas con un administrador en el servidor durante un rol activo.",
+              detalles:
+                "El staff está para mantener el orden y la diversión de todos. Coopera con ellos y respeta sus instrucciones.",
+            },
+            {
+              titulo: "Reportes y Denuncias",
+              descripcion:
+                "Los reportes de infracciones deben realizarse a través del sistema @ en el juego o mediante ticket en Discord. No interrumpas roles activos para reportar.",
+              detalles:
+                "Si es urgente y necesitas comunicar algo OOC brevemente, usa /ooc o // de manera concisa. Para reportes formales, usa siempre el sistema de tickets.",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS DE ROLEPLAY",
+          reglas: [
+            {
+              titulo: "Zonas Seguras",
+              descripcion:
+                "En ciertas zonas NO se puede iniciar roleplay agresivo, robos, secuestros ni violencia: Spawn inicial, Hospital (SAME), Comisaría (excepto raids organizados), Concesionarios de vehículos, Bancos (excepto robos organizados).",
+              detalles:
+                "Puedes huir hacia estas zonas si te persiguen (si estas en condiciones en cuanto al FearRP de hacerlo), pero no puedes iniciar acciones ilegales desde ellas. Si llegas huyendo a una zona segura, el perseguidor debe esperar a que salgas.",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS DE POLICÍA Y GOBIERNO",
+          reglas: [
+            {
+              titulo: "Requisitos y Conducta",
+              descripcion:
+                "Los oficiales de policía representan la ley y el orden. Deben actuar profesionalmente y respetar protocolos en todo momento.",
+              detalles:
+                "Mantén un comportamiento ejemplar. La policía debe ser modelo de conducta en el servidor.",
+            },
+            {
+              titulo: "Arrestos, Allanamientos y Detenciones",
+              descripcion:
+                "Requieren razón válida: orden de arresto, flagrancia, o testimonio creíble de almenos 2 testigos.",
+              detalles:
+                "No puedes arrestar por venganzas personales (esto es RDA - Random Arrest y es sancionable).",
+            },
+            {
+              titulo: "Uso de Fuerza Letal",
+              descripcion:
+                "Solo permitido cuando: el sospechoso representa peligro inminente para vidas, el sospechoso dispara primero, se han dado al menos 3 advertencias claras, o como último recurso tras intentos de arresto pacífico.",
+              detalles:
+                "Siempre prioriza arrestar sobre matar. La vida humana debe ser protegida incluso si se trata de criminales. Usa fuerza proporcional a la amenaza.",
+            },
+            {
+              titulo: "Registro y Cateos",
+              descripcion:
+                "Requieren orden judicial o consentimiento explícito del propietario. Necesitas evidencia suficiente: mínimo 2 testimonios independientes o evidencia directa (viste las actividades ilegales).",
+              detalles:
+                "Debe haber al menos 1 testigo policial durante el registro para validar lo encontrado. Anuncia tu presencia antes de entrar ('¡Policía! ¡Abran la puerta!, via advert o voz').",
+            },
+            {
+              titulo: "Toques de Queda",
+              descripcion:
+                "Deben anunciarse con mínimo 2 minutos de anticipación por /advert. Los civiles tienen 1 minuto para refugiarse. Solo puedes arrestar a quien esté en las calles tras el tiempo límite.",
+              detalles:
+                "Debe haber justificación seria: disturbios masivos, emergencia nacional, amenaza terrorista. No abuses de esta herramienta.",
+            },
+            {
+              titulo: "Checkpoints y Controles",
+              descripcion:
+                "Deben tener razón válida: búsqueda de sospechoso específico, control de rutina aleatorio, investigación en curso. No pueden detener a todos los vehículos constantemente.<br>Los controles aleatorios rutinarios pueden realizarse 1 vez cada 1 hora, debe ser autorizada por un presidente, y no puede durar mas de 15 minutos el rol.",
+              detalles: "",
+            },
+            {
+              titulo: "Equipamiento y Armamento",
+              descripcion:
+                "Solo pueden usar armas reglamentarias autorizadas por el servidor y las mismas deben ser utilizadas con responsabilidad.",
+              detalles: "",
+            },
+            {
+              titulo: "Cooperación entre Fuerzas",
+              descripcion:
+                "Diferentes cuerpos policiales deben cooperar, no competir. Las disputas internas deben resolverse IC mediante cadena de mando o el alcalde/presidente.",
+              detalles:
+                "No compitas por arrestos. Trabajen en equipo para la seguridad de la ciudad.",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS DE SAME (SERVICIO MÉDICO)",
+          reglas: [
+            {
+              titulo: "Prioridad de Atención",
+              descripcion:
+                "Los médicos deben atender a todos sin discriminación. En situaciones de múltiples heridos, prioriza por gravedad de las heridas, no por bando o afiliación.",
+              detalles:
+                "Durante tiroteos activos: <br>1) Espera a que la zona esté segura. <br>2) Atiende a las fuerzas del orden primero. <br>3) Luego atiende a criminales si están asegurados. <br>4) Solo ingresa a zonas de conflicto con escolta policial. (Si hay conectadas, sino ingresa solo)",
+            },
+            {
+              titulo: "Neutralidad Médica",
+              descripcion:
+                "Los médicos son completamente neutrales. No pueden participar en crímenes, no pueden negarse a atender a nadie, y no pueden revelar información de pacientes a la policía (secreto médico).",
+              detalles:
+                "Tu juramento es salvar vidas. Mantén la confidencialidad médica en todo momento. No tomes bandos en conflictos.",
+            },
+            {
+              titulo: "Protección de SAME",
+              descripcion:
+                "Está prohibido secuestrar, robar o matar a médicos en servicio. No pueden ser tomados como rehenes. Atacar a un médico resulta en sanción grave.",
+              detalles:
+                "Los médicos tienen inmunidad completa mientras ejercen su labor. Respeta su rol vital en el servidor.",
+            },
+          ],
+        },
+        {
+          categoria: "REGLAS DE CONSTRUCCIÓN",
+          reglas: [
             {
               titulo: "Balanceo de proteccion",
               descripcion:
@@ -474,282 +660,160 @@
           ],
         },
         {
-          categoria: "REGLAS DE MANIPULACION DE PROPS",
+          categoria: "REGLAS DE LA PURGA",
           reglas: [
             {
-              titulo: "Prohibido el Prop Kill",
+              titulo: "Inicio y Duración",
               descripcion:
-                "Está estrictamente prohibido matar o dañar a otros usuarios utilizando props. Esto incluye empujarlos, aplastarlos o dejarlos caer encima.",
-              detalles: " ",
+                "La purga inicia automáticamente cada 6 horas. Dura exactamente 15 minutos. El servidor anuncia claramente el inicio y el fin mediante mensajes en pantalla y sonidos.",
+              detalles:
+                "Durante la purga, muchas reglas normales se suspenden parcialmente para permitir caos controlado y diversión masiva.",
             },
             {
-              titulo: "Prohibido el Prop-Climb",
+              titulo: "Acciones Permitidas Durante la Purga",
               descripcion:
-                "Está prohibido trepar edificaciones o acceder a lugares inalcanzables mediante el uso de props. Esto incluye cualquier método para alcanzar zonas no diseñadas para el acceso regular.<br>Dentro de una casa puede hacerse, si solo si, se hace una rampa o escalera que no rompa con las reglas de construccion.",
-              detalles: " ",
+                "RDM permitido (asesinatos sin necesidad de razón RP). Robos sin restricción de número de participantes. Destrucción de propiedades. Combate masivo sin consecuencias.",
+              detalles:
+                "La purga es tu oportunidad para el caos total. Aprovéchala pero recuerda que al terminar vuelven todas las reglas a la normalidad.",
             },
             {
-              titulo: "Restricciones de Spawn de Props",
+              titulo: "Restricciones Durante la Purga",
               descripcion:
-                "No está permitido spawnear props muy grandes o en cantidad excesiva de manera innecesaria. De ser posible, usa el minimo de props necesarios para tu base. (Eso ultimo es opcional, pero se agradece si colaboran, se vera reflejado en el rendimiento del gameplay de todos)<br>Asimismo, está prohibido spawnear props en las calles o fuera de tu residencia a menos de que tu job lo permita.",
-              detalles: " ",
+                "NO se pueden robar: Armario Policial, Banco, Supermercados, Almacén Presidencial, Joyería (Se pueden raidear pero no se pueden robar las bovedas o armario). No esta permitido purgar en el spawn y en hospital, estas son zonas seguras durante la misma.",
+              detalles: "Los raids normales a propiedades privadas no tienen restricción durante la purga. Puedes raidear casas, bases de bandas, negocios privados, etc",
+            },
+            {
+              titulo: "Finalización de la Purga",
+              descripcion:
+                "Al finalizar, todas las hostilidades cesan INMEDIATAMENTE. No puedes continuar persiguiendo a alguien que estabas atacando. Vuelven a aplicarse todas las reglas normales de RDM y FearRP.",
+              detalles:
+                "La policía puede arrestar por crímenes cometidos POST-purga (después de que termine), pero no puede arrestar por lo ocurrido durante la purga en sí.",
             },
           ],
         },
         {
-          categoria: "REGLAS DE GUBERNAMENTALES",
+          categoria: "REGLAS DE PARTY (GRUPOS)",
           reglas: [
             {
-              titulo: "Gobierno y policia",
+              titulo: "Coherencia de Grupos",
               descripcion:
-                "La fuerza de seguridad es el pilar de la estabilidad y el orden en la ciudad. Sus acciones deben priorizas la seguridad civil y el cumplimiento de la ley. Es crucial que la policia utilice sus herramientas, incluyendo las armas no letales, de manera justa y proporcional.",
-              detalles: " ",
+                "Los grupos (parties) deben mantener coherencia roleplay. No puedes agrupar personajes con roles incompatibles entre si o que seria ilogico que esten aliados.",
+              detalles:
+                "Ejemplos VÁLIDOS: Policías entre sí, gangsters de la misma banda, empresarios cooperando, médicos coordinándose.<br>Ejemplos PROHIBIDOS: Policía con criminales activos, bandas enemigas declaradas, roles completamente opuestos sin razón IC valida.",
             },
             {
-              titulo: "Prohibido el RDA (Random Arrest)",
+              titulo: "Reglas Aplicables a Parties",
               descripcion:
-                "Todo trabajo policial o de seguridad que tenga esposas, debe utilizarlas responsablemente. Cada arresto o uso de las esposas debe estar respaldado por un rol y razones logicas validas.",
-              detalles: " ",
+                "Las parties NO eximen del cumplimiento de ninguna regla del servidor. Los límites de participantes en raids aplican a toda la party. Los cooldowns son compartidos entre miembros de la party si actuan en conjunto.",
+              detalles: "",
             },
             {
-              titulo: "Matar es el último recurso",
+              titulo: "Defensa de Propiedad",
               descripcion:
-                "La prioridad principal de la fuerza de seguridad es arrestar a los sospechosos. Matar a alguien es siempre el último recurso y solo se permite en situaciones donde la vida de un agente o civil esté en peligro inminente y no haya otra opción.",
-              detalles: " ",
+                "Solo los PROPIETARIOS y sus EMPLEADOS/CONTRATADOS oficiales pueden defender una propiedad. Los miembros de tu party NO pueden defender tu casa solo por estar en tu grupo.",
+              detalles: "",
             },
             {
-              titulo: "Impresoras de dinero (uso restringido)",
+              titulo: "Límites de Tamaño",
               descripcion:
-                "Los miembros de la fuerza de seguridad pueden usar impresoras de dinero solo si las manejan únicamente con el banquero. Está prohibido entregar impresoras a cualquier otro usuario.",
-              detalles: " ",
-            },
-            {
-              titulo: "Órdenes de arresto (/wanted)",
-              descripcion:
-                "Se puede emitir una orden de arresto usando el comando /wanted [Usuario] [Razón]. La razón debe ser válida y basada en el rol.",
-              detalles: " ",
-            },
-            {
-              titulo: "Órdenes de allanamiento (/warrant)",
-              descripcion:
-                "Para entrar a una propiedad privada, es obligatorio obtener una orden de allanamiento utilizando el comando /warrant [Usuario] [Razón]. Sin esta orden, el allanamiento es ilegal en el rol.",
-              detalles: " ",
-            },
-            {
-              titulo: "Acción obligatoria ante ilícitos",
-              descripcion:
-                "La policía debe actuar obligatoriamente ante cualquier acción ilícita. No pueden ignorar estos delitos.<br>Condiciones de FearRP:<br>- Si estas solo, y los criminales te superan en cantidad por 2 personas y estas estan aramadas, debes ceder (necesitas llamar refuerzos para poder actuar).<br>- Si estas en grupo con otros 2 policias o mas, no aplica la regla anterior, y estas obligado a actuar.",
-              detalles: " ",
-            },
-            {
-              titulo: "Prohibido apropiarse de items/entidades confizcadas",
-              descripcion:
-                "Los agentes tienen prohibido poseer o usar cualquier tipo de evidencia ilegal, estas deben ser destruidas de inmediato.",
-              detalles: " ",
-            },
-            {
-              titulo: "Allanamiento por denuncias de civiles",
-              descripcion:
-                "Se puede allanar una propiedad si dos o mas civiles acusan de forma consistente y creible que hay actividad ilegal en la propiedad o por parte del usuario.",
-              detalles: " ",
-            },
-            {
-              titulo: "Construcción en comisaría",
-              descripcion:
-                "Solo el comisario tiene permiso para construir o modificar dentro de las instalaciones de la comisaría.",
-              detalles: " ",
-            },
-            {
-              titulo: "Construcción en la casa rosada",
-              descripcion:
-                "Solo el presidente tiene permiso para construir o modificar dentro del edificio presidencial.",
-              detalles: " ",
-            },
-            {
-              titulo: "Toque de queda: Tiempo para civiles",
-              descripcion:
-                "Durante un toque de queda, la policía debe dar un margen de al menos 2 minutos a los civiles para que regresen a sus casas antes de proceder a arrestar o reprimir.",
-              detalles: " ",
+                "Máximo 5 personas por party para actividades ilegales (incluyendo raids). Sin límite para actividades legales (negocios, eventos sociales, reuniones).",
+              detalles:
+                "Los médicos de apoyo y mascotas cuentan como miembros para raids. Si tu party tiene 6+ personas, no pueden realizar raids juntos, tienen que dejar a uno fuera del raid.",
             },
           ],
         },
         {
-          categoria: "PRESIDENCIA",
+          categoria: "REGLAS DE RAIDEOS Y ROBOS",
           reglas: [
             {
-              titulo: "Uso de Impresora de Dinero y Armas",
+              titulo: "Condiciones Generales para Raids",
               descripcion:
-                "Tanto el presidente como su secretaria podrán hacer uso de la impresora de dinero, siempre que sea exclusivamente en su despacho. Además, ni el presidente ni su secretaria podrán poseer armas adicionales a las que se les proporcionan por defecto en su trabajo.",
-              detalles: " ",
+                "Máximo 5 participantes totales (incluyendo contratados, mascotas, médicos de apoyo). Al comenzar el raid, TODOS los participantes deben tener armas equipadas. Debes usar el comando /raid al iniciar",
+              detalles: "",
             },
             {
-              titulo: "Rol de Presidente (Dictador o Normal)",
+              titulo: "Requisitos Mínimos de Participantes",
               descripcion:
-                "Siendo presidente, podrás elegir si adoptar un rol de Dictador o de un Presidente normal. Ambas opciones deben desarrollarse dentro de los límites del roleplay y las normativas del servidor.",
-              detalles: " ",
+                "Banco o Comisaría: mínimo 3 atacantes.<br>Boliche, Casino, Hotel, Restaurante: mínimo 2 atacantes.<br>Casas y bases privadas: mínimo 1 atacante.",
+              detalles:
+                "Estos mínimos aseguran que los raids sean serios y planeados, no intentos solitarios improvisados contra objetivos grandes.",
             },
             {
-              titulo: "Restricción de Seguridad Privada",
+              titulo: "Regla de Muerte en Raids",
               descripcion:
-                "El presidente no podrá contratar seguridad privada. Su única protección designada es el SERVICIO SECRETO.",
-              detalles: " ",
+                "Si mueres durante un raid: NO puedes volver al mismo raid. Si vives en la propiedad, espera a que el raid termine para regresar. Si eres atacante, espera a tus compañeros en una zona alejada (mínimo 2 cuadras).",
+              detalles:
+                "Aplica NLR completa: no recuerdas quién te mató ni cómo. Respeta esta regla estrictamente, romperla arruina la experiencia para todos.",
             },
             {
-              titulo: "Condiciones para Toque de Queda",
+              titulo: "Cooldowns / Tiempos de Espera",
               descripcion:
-                "El toque de queda solo podrá ser aplicado durante raids grandes (Comisaría, Joyería, Banco) y durante una guerra o secuestro presidencial. El toque de queda deberá ser inmediatamente levantado apenas finalicen dichos eventos.",
-              detalles: " ",
+                "No puedes raidear la misma casa/base durante 20 minutos después de un raid. No puedes iniciar un nuevo raid en diferente ubicación durante 10 minutos.",
+              detalles:
+                "Estos tiempos aplican a TODOS los participantes del raid. Si tu amigo raideó hace 5 minutos, tú también debes esperar.",
             },
             {
-              titulo: "Vigencia y Anuncio de Leyes",
+              titulo: "Prohibición de Counter-Raid",
               descripcion:
-                "Las leyes entrarán en vigencia en cuanto el presidente termine de redactarlas en la pantalla y lo anuncie por medio de una emisión (/broadcast), aclarando 'en 5 minutos leyes vigentes'.",
-              detalles: " ",
+                "NO puedes intervenir en raids ajenos de ninguna forma. No puedes curar participantes. No puedes matar atacantes o defensores si no eres parte directa del raid.",
+              detalles:
+                "Mantente completamente al margen de conflictos que no te involucran. Observa desde lejos si quieres, pero no intervengas de ninguna manera.",
             },
             {
-              titulo: "Uso de Fondos de la Ciudad",
+              titulo: "RDM en Raids a Establecimientos Públicos",
               descripcion:
-                "El presidente no podrá usar los fondos de la ciudad para sí mismo. Todos los gastos deben estar justificados y ser para el beneficio de la ciudad o sus ciudadanos.",
-              detalles: " ",
-            },
-            {
-              titulo: "Refugio durante Toque de Queda",
-              descripcion:
-                "Toda persona sin casa (vagabundo, jugador de fútbol, ciudadanos, etc.) deben permanecer en la comisaria o el hospital durante el toque de queda.",
-              detalles: " ",
+                "En lugares públicos (Casino, Hospital, Banco, Restaurantes, Supermercados) NO puedes matar a civiles que no representen amenaza. Los civiles deben valorar FearRP y pueden ser tomados como rehenes.",
+              detalles:
+                "Matar a gente inocente cooperativa se considera RDM y es sancionable. Prioriza tomar rehenes sobre matar indiscriminadamente. Solo mata si hay resistencia o amenaza real.",
             },
           ],
         },
         {
-          categoria: "REGLAS DE PURGA",
+          categoria: "REGLAS DE CARJACKING (ROBO DE VEHÍCULOS)",
           reglas: [
             {
-              titulo: "Prohibido purgar con arma de Job",
+              titulo: "Procedimiento de Robo",
               descripcion:
-                "No podes usar ningun arma que venga incluida con tu trabajo para purgar.",
-              detalles: " ",
+                "Solo puedes robar un auto si el conductor no se encuentra en el, y este esta lejos o dentro de una propiedad. No puedes robar autos en lugares publicos como alrededor del obelisco, frente a comisaria, banco o hospital. Debes asegurarte de que no haya testigos.",
+              detalles: "",
             },
             {
-              titulo: "Zona Restringida para Trabajos Gubernamentales",
+              titulo: "Límite de Rescate",
               descripcion:
-                "Todos los trabajos gubernamentales deberán permanecer dentro de la zona RESTRINGIDA de la comisaría (a partir de la segunda puerta). Salir de esta zona es una infracción.",
-              detalles: " ",
+                "Máximo $2,500 por cada vehículo robado. El pago debe ser negociado mediante roleplay. No puedes matar al dueño si se niega a pagar o no tiene el dinero. En tal caso solo puedes destruir el vehiculo. ",
+              detalles:
+                "Destruir el vehículo después de recibir el pago se considera FailRP y mala fe. Cumple tu palabra en las negociaciones.",
             },
             {
-              titulo: "Policías: Prohibido Purgar, Permitido Defenderse",
+              titulo: "Oportunidad de rescate obligatoria",
               descripcion:
-                "Los policías NO PUEDEN PURGAR. Sin embargo, sí podrán defenderse ante un ataque si un ciudadano o purgador intenta entrar en la zona restringida de la comisaría.<br>IMPORTANTE: SOLO pueden defenderse dentro de comisaria, no pueden defenderse fuera de la misma.",
-              detalles: " ",
+                "Es obligatorio ofrecer la posibilidad de rescatarlo, no podes quedartelo para uso propio o romperlo sin razon.",
+              detalles: "",
             },
             {
-              titulo: "Restricción de Robos",
+              titulo: "Vehículos Protegidos",
               descripcion:
-                "El Armario Policial, Banco, Supermercados, Almacen Presidencial y Joyería no pueden ser robadas durante la purga.",
-              detalles: " ",
+                "NO se pueden robar: Autos de trabajos específicos (taxis, patrulleros, ambulancias), Vehículo presidencial o Vehículos de eventos del staff.",
+              detalles:
+                "Estos vehículos tienen inmunidad completa. Respeta esta restricción.",
+            },
+            {
+              titulo: "Persecuciones Vehiculares",
+              descripcion:
+                "Si robas un vehículo y la policía te persigue, puedes intentar escapar. El dueño puede pedir ayuda policial para recuperar su vehículo.",
+              detalles: "",
             },
           ],
         },
         {
-          categoria: "REGLAS DE PARTY",
+          categoria: "RECOMENDACIONES FINALES",
           reglas: [
             {
-              titulo: "Coherencia a la hora de formar un grupo",
+              titulo: "Para Nuevos Jugadores",
               descripcion:
-                "Un policía, por ejemplo, no puede compartir una party con ladrones. Las parties deben mantener la coherencia con los roles de cada jugador para evitar situaciones de FailRP que rompan la inmersión del juego.",
-              detalles: " ",
-            },
-            {
-              titulo: "Toda party tendrá que respetar las reglas",
-              descripcion:
-                "Las parties no eximen del cumplimiento de las reglas generales de convivencia y las específicas de cada rol. Esto incluye normas de construcción, comportamiento y cualquier otra regla del servidor.",
-              detalles: " ",
-            },
-            {
-              titulo: "Defensa de propiedad",
-              descripcion:
-                "La party no puede defender tu casa o edificio (armería, distribuidor, casino, banco, etc...), solo los propietarios de la misma o contratados.",
-              detalles: " ",
-            },
-          ],
-        },
-        {
-          categoria: "REGLAS DE PARTY",
-          reglas: [
-            {
-              titulo: "Coherencia a la hora de formar un grupo",
-              descripcion:
-                "Un policía, por ejemplo, no puede compartir una party con ladrones. Las parties deben mantener la coherencia con los roles de cada jugador para evitar situaciones de FailRP que rompan la inmersión del juego.",
-              detalles: " ",
-            },
-            {
-              titulo: "Toda party tendrá que respetar las reglas",
-              descripcion:
-                "Las parties no eximen del cumplimiento de las reglas generales de convivencia y las específicas de cada rol. Esto incluye normas de construcción, comportamiento y cualquier otra regla del servidor.",
-              detalles: " ",
-            },
-            {
-              titulo: "Defensa de propiedad",
-              descripcion:
-                "La party no puede defender tu casa o edificio (armería, distribuidor, casino, banco, etc...), solo los propietarios de la misma o contratados.",
-              detalles: " ",
-            },
-          ],
-        },
-        {
-          categoria: "REGLAS DE RAIDEOS",
-          reglas: [
-            {
-              titulo: "Condiciones Generales para Robos/Raids",
-              descripcion:
-                "- No se pueden formar robos/raids de más de 5 Integrantes, esto incluye a los contratados, mascotas y medicos de apoyo.<br>- Al comenzar el raid, todos los participantes deberán tener el arma equipada.<br>- Los robos a Banco o Comisaría no pueden tener menos de 3 integrantes.<br>- Los robos al boliche, casino, hotel y restaurante no pueden tener menos de 2 integrantes.<br>- Si mueres durante un raid, ya sea como defensor o atacante, no puedes volver al mismo. Si vivis en la propiedad debes esperar a que el raid termine para volver, y si sos del grupo de los atacantes, debes esperar a tus compañeros en alguna zona alejada.",
-              detalles: " ",
-            },
-            {
-              titulo: "Cooldown / Tiempos de espera",
-              descripcion:
-                "- No podes volver a raidear la misma casa hasta dentro de 20 minutos.<br>- No podes iniciar un nuevo raid en una casa distinta hasta dentro de 10 minutos.",
-              detalles: " ",
-            },
-            {
-              titulo: "NO Counter-Raid",
-              descripcion:
-                "No se podrá intervenir en raids/robos ajenos curando, matando, incluyéndote o interviniendo en un robo ya empezado. Debes mantenerte al margen de robos en los que no seas participante directo.",
-              detalles: " ",
-            },
-            {
-              titulo: "Abandono de Raid de Joyería/Boveda",
-              descripcion:
-                "En caso de que se esté llevando a cabo un robo a Joyería o a la boveda del banco y la purga comenzara, se debe abandonar el raid inmediatamente. La purga tiene prioridad.",
-              detalles: " ",
-            },
-            {
-              titulo: "RDM en Raids a establecimientos publicos",
-              descripcion:
-                "Se considera RDM entrar a robar un establecimiento publico (casino, hospital, banco, restaurantes, supermercados) y matar a las personas que estén dentro las cuales no presenten una amenaza para el ladrón y valoren su vida. Ellos deberán respetar el FearRP y pueden ser tomados como rehenes en lugar de ser abatidos sin justificación.",
-              detalles: " ",
-            },
-          ],
-        },
-        {
-          categoria: "CARJACKING (Robo de Vehiculos)",
-          reglas: [
-            {
-              titulo: "Rescate",
-              descripcion:
-                "El límite de dinero de rescate por automóvil es de $2.500 por cada uno.",
-              detalles: " ",
-            },
-            {
-              titulo: "Prohibido robar autos de job",
-              descripcion:
-                "NO se podrán robar autos de trabajos específicos (como taxis, patrulleros, o el auto del presidente). Estos vehículos están protegidos.",
-              detalles: " ",
-            },
-            {
-              titulo: "Prohibido matar al conductor",
-              descripcion:
-                "No está permitido matar al conductor si se encuentra dentro del vehículo para robarlo.",
-              detalles: " ",
+                "Lee completamente estas reglas antes de jugar. Observa a jugadores experimentados. Pregunta al staff si tienes dudas.",
+              detalles:
+                "No tengas miedo de cometer errores menores al aprender. El staff es comprensivo con jugadores nuevos en garry's mod que muestran voluntad de mejorar.",
             },
           ],
         },
