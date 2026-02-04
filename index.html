@@ -920,54 +920,52 @@
       const searchInput = document.getElementById("searchInput");
       const noResultsMsg = document.getElementById("noResults");
 
-      const searchInput = document.getElementById("searchInput");
-const noResultsMsg = document.getElementById("noResults");
+      searchInput.addEventListener("input", function () {
+        const term = this.value.toLowerCase().trim();
+        const sections = document.getElementsByClassName("rule-section");
+        let hasResults = false;
 
-searchInput.addEventListener("input", function () {
-  const term = this.value.toLowerCase().trim();
-  const sections = document.getElementsByClassName("rule-section");
-  let hasResults = false;
-
-  for (let section of sections) {
-    const cards = section.getElementsByClassName("rule-card");
-    let sectionHasResults = false;
-
-    for (let card of cards) {
-      const text = card.textContent.toLowerCase();
-
-      if (term === "" || text.includes(term)) {
-        card.style.display = "block";
-        if (term !== "") {
-          sectionHasResults = true;
-          hasResults = true;
+        // Si no hay término de búsqueda, mostrar todo normal
+        if (term === "") {
+          for (let section of sections) {
+            section.style.display = "block";
+            section.classList.remove("active");
+            const cards = section.getElementsByClassName("rule-card");
+            for (let card of cards) {
+              card.style.display = "block";
+            }
+          }
+          noResultsMsg.style.display = "none";
+          return;
         }
-      } else {
-        card.style.display = "none";
-      }
-    }
 
-    // Si estamos buscando algo
-    if (term !== "") {
-      if (sectionHasResults) {
-        section.style.display = "block";
-        section.classList.add("active");
-      } else {
-        section.style.display = "none";
-      }
-    } else {
-      // Si no hay búsqueda, mostrar todas las secciones
-      section.style.display = "block";
-      for (let card of cards) {
-        card.style.display = "block";
-      }
-      hasResults = true;
-    }
-  }
+        // Si hay término de búsqueda, filtrar
+        for (let section of sections) {
+          const cards = section.getElementsByClassName("rule-card");
+          let sectionHasMatch = false;
 
-  noResultsMsg.style.display = hasResults ? "none" : "block";
-});
+          for (let card of cards) {
+            const text = card.textContent.toLowerCase();
+            if (text.includes(term)) {
+              card.style.display = "block";
+              sectionHasMatch = true;
+            } else {
+              card.style.display = "none";
+            }
+          }
+
+          if (sectionHasMatch) {
+            section.style.display = "block";
+            section.classList.add("active");
+            hasResults = true;
+          } else {
+            section.style.display = "none";
+            section.classList.remove("active");
+          }
+        }
+
+        noResultsMsg.style.display = hasResults ? "none" : "block";
+      });
     </script>
   </body>
 </html>
-
-
