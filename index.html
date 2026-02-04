@@ -920,33 +920,54 @@
       const searchInput = document.getElementById("searchInput");
       const noResultsMsg = document.getElementById("noResults");
 
-      searchInput.addEventListener("input", function () {
-        const term = this.value.toLowerCase().trim();
-        const cards = document.getElementsByClassName("rule-card");
-        let hasResults = false;
+      const searchInput = document.getElementById("searchInput");
+const noResultsMsg = document.getElementById("noResults");
 
-        for (let card of cards) {
-          const text = card.textContent.toLowerCase();
-          const section = card.closest(".rule-section");
+searchInput.addEventListener("input", function () {
+  const term = this.value.toLowerCase().trim();
+  const sections = document.getElementsByClassName("rule-section");
+  let hasResults = false;
 
-          if (text.includes(term)) {
-            card.style.display = "block";
-            // Si se busca algo, forzamos que se abra la sección
-            if (term !== "") section.classList.add("active");
-            hasResults = true;
-          } else {
-            card.style.display = "none";
-          }
-        }
+  for (let section of sections) {
+    const cards = section.getElementsByClassName("rule-card");
+    let sectionHasResults = false;
 
-        if (term === "") {
-          for (let card of cards) card.style.display = "block";
+    for (let card of cards) {
+      const text = card.textContent.toLowerCase();
+
+      if (term === "" || text.includes(term)) {
+        card.style.display = "block";
+        if (term !== "") {
+          sectionHasResults = true;
           hasResults = true;
         }
+      } else {
+        card.style.display = "none";
+      }
+    }
 
-        noResultsMsg.style.display = hasResults ? "none" : "block";
-      });
+    // Si estamos buscando algo
+    if (term !== "") {
+      if (sectionHasResults) {
+        section.style.display = "block";
+        section.classList.add("active");
+      } else {
+        section.style.display = "none";
+      }
+    } else {
+      // Si no hay búsqueda, mostrar todas las secciones
+      section.style.display = "block";
+      for (let card of cards) {
+        card.style.display = "block";
+      }
+      hasResults = true;
+    }
+  }
+
+  noResultsMsg.style.display = hasResults ? "none" : "block";
+});
     </script>
   </body>
 </html>
+
 
